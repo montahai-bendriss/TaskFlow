@@ -1,0 +1,87 @@
+﻿TaskFlow
+
+
+Application Mobile de Gestion des Tâches
+
+
+
+
+
+
+Rapport de Documentation
+
+
+
+
+
+Développé par : Montahai Ben Driss
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Année : 2025
+________________
+        
+Plan du Document
+
+
+1.  Présentation Général
+2. Objectifs de l'Application
+3. Fonctionnalités Principales
+4. Parcours Utilisateur
+5. Public Cible
+6. Technologies Utilisées
+7. Mécanismes de Sécurité
+8. Conclusion
+________________
+
+
+1. Présentation Générale
+TaskFlow est une application mobile conçue pour aider les utilisateurs à organiser efficacement leurs tâches quotidiennes. Elle offre une interface intuitive permettant la création, la gestion et le suivi des tâches, tout en fournissant des outils de visualisation tels qu'un calendrier interactif et des statistiques de productivité.
+2. Objectifs de l'Application
+- Permettre aux utilisateurs de créer et gérer leurs tâches personnelles.
+- Fournir une vue d'ensemble des tâches via un calendrier intégré.
+- Offrir des statistiques pour suivre la progression et la productivité.
+- Assurer une expérience utilisateur fluide et sécurisée.
+3. Fonctionnalités Principales
+3.1. Gestion des Tâches
+- Création, édition, suppression et suivi des tâches.
+- Ajout de descriptions, priorités, dates limites, catégories.
+- Marquage de l’état : terminée / non terminée.
+3.2. Vue Calendrier
+- Visualisation des tâches dans un calendrier interactif.
+- Navigation par jour/semaine/mois.
+3.3. Statistiques
+- Graphique circulaire (Pie Chart) des tâches.
+- Vue par catégorie et priorité.
+3.4. Authentification
+- Inscription, connexion, déconnexion.
+4. Parcours Utilisateur
+1. Connexion ou inscription via formulaire sécurisé.
+2. Accès au tableau de bord (liste de tâches).
+3. Navigation vers calendrier ou statistiques.
+4. Création et mise à jour de tâches.
+5. Déconnexion sécurisée.
+5. Public Cible
+Toute personne souhaitant organiser efficacement ses tâches personnelles ou professionnelles.
+6. Technologies Utilisées
+- Flutter pour l’interface mobile multi-plateforme.
+- Node.js côté serveur pour gérer les requêtes API.
+- Base de données connectée (non détaillée ici).
+7. Mécanismes de Sécurité
+- Utilisation de JWT (JSON Web Tokens) pour vérifier l’authenticité des sessions utilisateurs.
+- Middleware Node.js qui bloque l’accès aux routes protégées sans token valide.
+- Encodage des mots de passe avec bcrypt pour assurer que les données sensibles ne soient jamais stockées en clair.
+- Validation serveur de toutes les données entrantes pour se prémunir contre les injections et manipulations.
+8. Conclusion
+TaskFlow offre une solution moderne, sécurisée et facile à prendre en main pour la gestion de tâches. Elle intègre un design mobile clair, une authentification protégée, une visualisation efficace et des statistiques utiles pour suivre sa productivité.
